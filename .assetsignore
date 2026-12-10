@@ -3,3 +3,6 @@ wrangler.jsonc
 .assetsignore
 .gitattributes
 CNAME
+.git
+.vscode
+node_modules
