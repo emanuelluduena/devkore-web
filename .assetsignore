@@ -1,3 +1,4 @@
+# Archivos internos que Cloudflare no debe publicar
 wrangler.jsonc
 .assetsignore
 .gitattributes
